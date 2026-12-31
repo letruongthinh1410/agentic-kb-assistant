@@ -390,9 +390,9 @@
     "document_name": "fileSearchStores/optisignssupportdocs-9umxs3xlf0el/upload/operations/externalstorageonoptisignsd-ifhfouxd9tt3"
   },
   "20062273670163": {
-    "updated_at": "2026-12-04T14:34:18Z",
+    "updated_at": "2026-12-30T21:39:55Z",
     "slug": "how-to-control-and-schedule-playlist-items",
-    "document_name": "fileSearchStores/optisignssupportdocs-9umxs3xlf0el/upload/operations/howtocontrolandscheduleplay-9cwgiqppor7n"
+    "document_name": "fileSearchStores/optisignssupportdocs-9umxs3xlf0el/upload/operations/howtocontrolandscheduleplay-pyp0vnhs4rt2"
   },
   "19589190970771": {
     "updated_at": "2026-12-04T20:39:30Z",
@@ -405,9 +405,9 @@
     "document_name": "fileSearchStores/optisignssupportdocs-9umxs3xlf0el/upload/operations/howtousethevivaengageappfor-c0kobacb0wgy"
   },
   "18988049363859": {
-    "updated_at": "2026-11-25T17:34:23Z",
+    "updated_at": "2026-12-30T21:36:42Z",
     "slug": "push-contents-to-your-screens",
-    "document_name": "fileSearchStores/optisignssupportdocs-9umxs3xlf0el/upload/operations/pushcontentstoyourscreensmd-y1x0vc3flsbg"
+    "document_name": "fileSearchStores/optisignssupportdocs-9umxs3xlf0el/upload/operations/pushcontentstoyourscreensmd-bizftl001rwd"
   },
   "18823504383891": {
     "updated_at": "2026-12-28T17:02:22Z",
@@ -1010,9 +1010,9 @@
     "document_name": "fileSearchStores/optisignssupportdocs-9umxs3xlf0el/upload/operations/doesoptisignsoffernonprofit-5k2r27o58c23"
   },
   "360016247974": {
-    "updated_at": "2026-11-25T17:57:49Z",
+    "updated_at": "2026-12-30T21:21:37Z",
     "slug": "how-to-upload-manage-your-files-assets",
-    "document_name": "fileSearchStores/optisignssupportdocs-9umxs3xlf0el/upload/operations/howtouploadmanageyourfilesa-akh40cndsg5p"
+    "document_name": "fileSearchStores/optisignssupportdocs-9umxs3xlf0el/upload/operations/howtouploadmanageyourfilesa-v6iqvizt8pmw"
   },
   "360016342373": {
     "updated_at": "2026-12-17T15:34:44Z",
@@ -2168,5 +2168,10 @@
     "updated_at": "2026-12-28T17:10:52Z",
     "slug": "forgot-your-password-or-didn-t-get-the-reset-email",
     "document_name": "fileSearchStores/optisignssupportdocs-9umxs3xlf0el/upload/operations/forgotyourpasswordordidntge-5sh5ynhzxulq"
+  },
+  "59128338772755": {
+    "updated_at": "2026-12-30T21:41:27Z",
+    "slug": "content-approval-with-revue",
+    "document_name": "fileSearchStores/optisignssupportdocs-9umxs3xlf0el/upload/operations/contentapprovalwithrevuemd-ss51zgicq6a7"
   }
 }
